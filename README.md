@@ -20,7 +20,3 @@ Dự án thiết kế và lập trình tầng Database cho **Hệ thống Quản
 3. [`03_Functions_Procedures.sql`](file:///d:/Project%20SQL%20Server/HRM-Payroll-System/03_Functions_Procedures.sql)
 4. [`04_Triggers.sql`](file:///d:/Project%20SQL%20Server/HRM-Payroll-System/04_Triggers.sql)
 5. Chạy phần Demo và các báo cáo trong [`05_Views_Reports.sql`](file:///d:/Project%20SQL%20Server/HRM-Payroll-System/05_Views_Reports.sql)
-
-## Sơ đồ ERD
-
-![ERD HRM Payroll System](file:///d:/Project%20SQL%20Server/HRM-Payroll-System/ERD_HRM_Payroll.png)
